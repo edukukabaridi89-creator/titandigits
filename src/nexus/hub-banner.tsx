@@ -2,7 +2,7 @@
 import React from 'react';
 import { Figure, lookFor } from './robot';
 
-/** Dollar Stream card artwork: a crowned robot with a blue visor, a bar chart on the left and the trade type on the right. */
+/** Titan Digits card artwork: a crowned robot with a blue visor, a bar chart on the left and the trade type on the right. */
 export const HubBanner = ({ seed, accent, kind }: { seed: number; accent: string; kind: 'over' | 'under' | 'even' | 'odd' | 'rise' | 'fall' }) => {
     const uid = `qb${seed}`;
     const upward = kind === 'over' || kind === 'rise' || kind === 'even';
